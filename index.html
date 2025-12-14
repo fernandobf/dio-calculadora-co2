@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de CO₂</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Calculadora de Emissão de CO₂</h1>
+
+    <label>Origem</label>
+    <select id="origin"></select>
+
+    <label>Destino</label>
+    <select id="destination"></select>
+
+    <label class="inline">
+      <input type="checkbox" id="manual"> Inserir distância manualmente
+    </label>
+
+    <input id="distance" type="number" placeholder="Distância (km)">
+
+    <h2>Meio de transporte</h2>
+    <div class="transport-cards">
+      <div class="transport active" data-type="bicicleta">🚲<span>Bicicleta</span></div>
+      <div class="transport" data-type="carro">🚗<span>Carro</span></div>
+      <div class="transport" data-type="onibus">🚌<span>Ônibus</span></div>
+      <div class="transport" data-type="caminhao">🚚<span>Caminhão</span></div>
+    </div>
+
+    <p class="result" id="result"></p>
+    <p class="trees" id="trees"></p>
+  </main>
+
+  <script src="js/capitals-data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
